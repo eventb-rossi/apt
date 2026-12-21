@@ -4,12 +4,12 @@ Upstream-Contact: CLEARSY <contact@clearsy.com>
 Source: https://www.atelierb.eu/
 
 Files: *
-Copyright: 2024 CLEARSY System Engineering
+Copyright: 2026 CLEARSY System Engineering
 License: Atelier-B-Community
  Atelier B Community Edition is proprietary freeware published by CLEARSY. It
  may be downloaded and used free of charge under the terms of the Atelier B
  end-user licence agreement that is shipped with the package as
- /opt/atelierb-free-24.04.2/share/doc/licensing/LicenseAtelierB_en.pdf
+ /opt/atelierb-free-26.12/share/doc/licensing/LicenseAtelierB_en.pdf
  (with a French version alongside it).
  .
  This package merely repackages the unmodified upstream binaries for

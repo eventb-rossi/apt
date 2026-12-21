@@ -5,7 +5,7 @@ set -euo pipefail
 : "${ROOT:?}" "${PKG:?}" "${UVER:?}" "${ORIG:?}" "${DOWNLOADS:?}"
 source "$ROOT/scripts/lib.sh"
 
-url="https://www.atelierb.eu/wp-content/uploads/2024/10/atelierb-free-${UVER}-ubuntu-24.04.deb"
+url="https://www.atelierb.eu/wp-content/uploads/2026/12/atelierb-free-${UVER}-ubuntu-24.04.deb"
 deb="$DOWNLOADS/atelierb-free-${UVER}-ubuntu-24.04.deb"
 fetch "$url" "$deb"
 

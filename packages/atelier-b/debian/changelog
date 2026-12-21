@@ -1,3 +1,10 @@
+atelier-b (26.12-1) noble; urgency=medium
+
+  * Update to upstream 26.12.
+  * Depend on Qt 6 instead of Qt 5, following the upstream vendor package.
+
+ -- Denis Efremov <efremov@linux.com>  Mon, 21 Dec 2026 08:34:36 +0000
+
 atelier-b (24.04.2-1) noble; urgency=medium
 
   * Initial Ubuntu/Debian packaging of Atelier B Community Edition.
